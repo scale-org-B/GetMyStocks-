@@ -1,0 +1,6 @@
+build
+*.log
+.gradle
+.idea
+target/
+*.iml

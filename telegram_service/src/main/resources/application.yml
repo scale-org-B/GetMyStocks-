@@ -1,0 +1,25 @@
+server:
+  port: 8082
+bot:
+  telegram:
+    botToken: ${secret.bot.telegram.token}
+    botUsername: get_my_stocks_bot
+    port: 8082
+spring:
+  application:
+    name: telegram_service
+  kafka:
+    bootstrap-servers: PLAINTEXT://kafka:9092
+  redis:
+    host: redis
+
+
+topic:
+  share: share.topic
+  bond: bond.topic
+  portfolio: portfolio.topic
+  request: req.topic
+  share_res: share_res.topic
+  bond_res: bond_res.topic
+  portfolio_res: portfolio_res.topic
+
